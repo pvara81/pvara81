@@ -21,4 +21,12 @@ public class Test{
     System.out.println("Sub method added...")
   }
 
+  public void mul(){
+    int a = 10;
+    int b = 15;
+    int c = a*b;
+    System.out.println(c);
+    System.out.println("mul method added...")
+  }
+
 }
