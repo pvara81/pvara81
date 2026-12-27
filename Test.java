@@ -10,7 +10,7 @@ public class Test{
     int b = 15;
     int c = a+b;
     System.out.println(c);
-    System.out.println("Sum method added...")
+    System.out.println("Sum method added...");
   }
 
   public void sub(){
@@ -18,7 +18,15 @@ public class Test{
     int b = 15;
     int c = a-b;
     System.out.println(c);
-    System.out.println("Sub method added...")
+    System.out.println("Sub method added...");
+  }
+
+  public void div(){
+    int a = 10;
+    int b = 15;
+    int c = a/b;
+    System.out.println(c);
+    System.out.println("div method added...");
   }
 
   public void mul(){
