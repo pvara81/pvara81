@@ -6,11 +6,19 @@ public class Test{
   }
 
   public void sum(){
-
     int a = 10;
     int b = 15;
     int c = a+b;
     System.out.println(c);
     System.out.println("Sum method added...")
   }
+
+  public void sub(){
+    int a = 10;
+    int b = 15;
+    int c = a-b;
+    System.out.println(c);
+    System.out.println("Sub method added...")
+  }
+
 }
